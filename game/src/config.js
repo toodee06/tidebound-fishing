@@ -45,7 +45,7 @@ export const SPOTS = [
   {
     id: 'trench', name: 'Deep Glow Trench', key: '3',
     blurb: 'Slow, deep — and something huge glows below.',
-    biteSpeed: 0.72, rarityBias: 2, fightBias: 1.22,
+    biteSpeed: 0.78, rarityBias: 2, fightBias: 1.22, // parent-tuned: trench waits stay tense, not idle
     sky: ['#12082e', '#2a1458', '#472a86'],
   },
 ];
